@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/loberia/acts",
+ "path": "argentina/buenos-aires/loberia/acts",
+ "acts": 962,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Lobería (SIBOM)",
+ "name": "Lobería",
+ "code": "AR-B-LOBERIA",
+ "language": "es",
+ "coverage": "962 acts, 962 dated versions from 2017-03-31 to 2026-11-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2017-03-31",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Lobería (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
